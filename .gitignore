@@ -1,0 +1,10 @@
+node_modules/
+data/vote-store.json
+dist/
+.firebase/
+firebase.web.json
+.omx/
+build.log
+esbuild.log
+tailwind.log
+목차.pdf

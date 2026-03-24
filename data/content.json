@@ -1,0 +1,607 @@
+{
+  "book": {
+    "author": "박진환, 서원진, 박권",
+    "buyUrl": "https://www.yes24.com/product/goods/183538633",
+    "coverAlt": "요즘 교사를 위한 에듀테크 수업 활용 가이드 표지",
+    "coverImage": "/book-cover.jpg",
+    "subtitle": "with 2022 개정 교육과정",
+    "title": "요즘 교사를 위한 에듀테크 수업 활용 가이드"
+  },
+  "tools": [
+    {
+      "id": "google-forms",
+      "name": "구글 설문",
+      "officialName": "Google Forms",
+      "homepage": "https://workspace.google.com/intl/en/products/forms/",
+      "tagline": "응답을 깔끔하게 모으고 학생 참여를 바로 수업에 연결하는 도구",
+      "summary": "학생과 함께 퀴즈를 만들거나 학급 응답을 수집할 때 빠르게 활용하기 좋은 설문 도구입니다.",
+      "chapters": [
+        {
+          "page": 38,
+          "title": "구글 설문으로 학생들과 함께 블루킷 퀴즈 만들기",
+          "description": "학생들과 함께 퀴즈를 만들어 보세요."
+        },
+        {
+          "page": 218,
+          "title": "구글 설문지로 원하는 형식의 응답 받기",
+          "description": "데이터 정리 시간은 줄이고, 처음부터 깔끔하게 수집하세요."
+        }
+      ]
+    },
+    {
+      "id": "blooket",
+      "name": "블루킷",
+      "officialName": "Blooket",
+      "homepage": "https://www.blooket.com/",
+      "tagline": "게임처럼 즐기며 배우는 몰입형 퀴즈",
+      "summary": "짧은 시간 안에 교실 분위기를 끌어올리고 반복 학습을 게임처럼 만들 수 있는 퀴즈 플랫폼입니다.",
+      "mbtiProfile": {
+        "title": "불꽃 점화형",
+        "summary": "첫 5분의 집중력을 누구보다 중시하는 선생님입니다. 게임 요소로 수업의 리듬을 만들고 분위기를 단번에 끌어올리는 데 강합니다."
+      },
+      "chapters": [
+        {
+          "page": 29,
+          "title": "블루킷으로 몰입형 퀴즈 수업하기",
+          "description": "게임처럼 즐기며 배우는 수업, 선생님도 쉽게 시작할 수 있습니다."
+        }
+      ]
+    },
+    {
+      "id": "zep-quiz",
+      "name": "젭퀴즈",
+      "officialName": "ZEP QUIZ",
+      "homepage": "https://quiz.zep.us/en",
+      "tagline": "아바타와 공간감을 더한 메타버스형 퀴즈",
+      "summary": "아바타 기반 상호작용으로 문제 풀이에 공간감과 현장감을 더해 주는 퀴즈 도구입니다.",
+      "chapters": [
+        {
+          "page": 46,
+          "title": "젭퀴즈로 아바타 퀴즈 시작하기",
+          "description": "메타버스 속 아바타와 AI 퀴즈로 학생들이 함께 몰입하며 배웁니다."
+        }
+      ]
+    },
+    {
+      "id": "plickers",
+      "name": "플리커스",
+      "officialName": "Plickers",
+      "homepage": "https://get.plickers.com/",
+      "tagline": "기기 없이도 반 전체 반응을 빠르게 읽는 즉답 도구",
+      "summary": "학생 기기 없이도 종이 카드만으로 빠르게 반응을 수집할 수 있어 형성평가에 적합합니다.",
+      "mbtiProfile": {
+        "title": "즉답 리액터형",
+        "summary": "수업 중간중간 학생들의 신호를 놓치지 않는 선생님입니다. 빠른 체크인과 즉시 피드백으로 수업 템포를 탄탄하게 잡습니다."
+      },
+      "chapters": [
+        {
+          "page": 56,
+          "title": "Plickers로 학생들의 진솔한 반응 듣기",
+          "description": "학생들이 눈치보지 않고 솔직하게 대답하게 만드는 방법"
+        }
+      ]
+    },
+    {
+      "id": "zoomit",
+      "name": "줌잇",
+      "officialName": "ZoomIt",
+      "homepage": "https://learn.microsoft.com/en-us/sysinternals/downloads/zoomit",
+      "tagline": "화면 강조와 필기로 설명 흐름을 또렷하게 만드는 발표 도구",
+      "summary": "확대, 주석, 타이머 기능으로 화면 시연이나 판서형 설명의 전달력을 높이는 보조 도구입니다.",
+      "chapters": [
+        {
+          "page": 66,
+          "title": "ZoomIt으로 화면 강조 수업하기",
+          "description": "확대와 필기로 시선을 집중시켜요."
+        }
+      ]
+    },
+    {
+      "id": "onenote",
+      "name": "원노트",
+      "officialName": "OneNote",
+      "homepage": "https://www.microsoft.com/en-us/education/products/onenote",
+      "tagline": "한 권의 디지털 필기장으로 협업 학습을 엮는 도구",
+      "summary": "공유 필기장으로 학생 자료와 필기 내용을 한곳에 모아 협업 학습을 설계하기 좋습니다.",
+      "chapters": [
+        {
+          "page": 80,
+          "title": "원노트 수업용 전자 필기장으로 협업 학습 시작하기",
+          "description": "학생들의 필기 내용을 한곳에서 확인하고 학습 자료를 제공해요."
+        }
+      ]
+    },
+    {
+      "id": "phet",
+      "name": "PhET",
+      "officialName": "PhET",
+      "homepage": "https://phet.colorado.edu/",
+      "tagline": "교실 밖에서도 실험과 탐구를 깊게 만드는 디지털 실험실",
+      "summary": "과학과 수학 개념을 시뮬레이션으로 탐구하게 해 주는 대표적인 디지털 실험 도구입니다.",
+      "mbtiProfile": {
+        "title": "탐구 실험형",
+        "summary": "학생이 직접 조작하고 관찰하며 개념을 발견하는 수업을 선호하는 선생님입니다. 설명보다 체험이 먼저인 탐구형 흐름에 잘 맞습니다."
+      },
+      "chapters": [
+        {
+          "page": 97,
+          "title": "PhET, 교실의 한계를 넘는 디지털 실험실",
+          "description": "위험한 화학 반응, 눈에 보이지 않는 원자까지 안전하게 탐구해요."
+        }
+      ]
+    },
+    {
+      "id": "flourish",
+      "name": "플러리시",
+      "officialName": "Flourish",
+      "homepage": "https://flourish.studio/visualisations",
+      "tagline": "움직이는 그래프로 발표와 데이터 스토리텔링을 강화하는 도구",
+      "summary": "정적인 그래프를 넘어 인터랙티브 시각화로 발표 자료의 설득력을 키우는 데 유리합니다.",
+      "chapters": [
+        {
+          "page": 102,
+          "title": "Flourish로 설득력 있는 발표 자료 만들기",
+          "description": "움직이는 그래프를 통해 효과적으로 내용을 전달해요."
+        }
+      ]
+    },
+    {
+      "id": "google-earth",
+      "name": "구글 어스",
+      "officialName": "Google Earth",
+      "homepage": "https://www.google.com/earth/about/",
+      "tagline": "교실 안에서 세계를 탐험하게 하는 공간 기반 도구",
+      "summary": "위치와 지형, 공간 맥락을 생생하게 보여 주어 사회·과학·융합 수업에 확장성이 큽니다.",
+      "chapters": [
+        {
+          "page": 110,
+          "title": "구글 어스: 교실에서 떠나는 세계 일주",
+          "description": "여행 경험이 부족한 학생들에게 세상을 선물하세요."
+        }
+      ]
+    },
+    {
+      "id": "bookcreator",
+      "name": "북크리에이터",
+      "officialName": "Book Creator",
+      "homepage": "https://bookcreator.com/teachers/",
+      "tagline": "학생 결과물을 한 권의 디지털 책으로 엮는 기록 도구",
+      "summary": "학급 문집, 포트폴리오, 프로젝트 아카이브를 멀티미디어 책으로 남기기 좋습니다.",
+      "mbtiProfile": {
+        "title": "기록 아카이버형",
+        "summary": "배움이 지나가는 순간보다 남는 결과물을 중요하게 여기는 선생님입니다. 학생의 성장 과정을 책처럼 엮어 오래 남기는 데 강점이 있습니다."
+      },
+      "chapters": [
+        {
+          "page": 116,
+          "title": "Book Creator로 우리 반 디지털 문집 만들기",
+          "description": "시간과 비용 걱정 없이 학생들의 1년을 책 한 권에 담아 보세요."
+        }
+      ]
+    },
+    {
+      "id": "canva",
+      "name": "캔바",
+      "officialName": "Canva",
+      "homepage": "https://www.canva.com/education/teachers/",
+      "tagline": "수업 자료와 학생 작품을 시각적으로 빛나게 하는 도구",
+      "summary": "포트폴리오, 발표 자료, 시뮬레이션 자료까지 폭넓게 제작할 수 있는 시각 제작 플랫폼입니다.",
+      "mbtiProfile": {
+        "title": "비주얼 메이커형",
+        "summary": "보는 순간 이해되는 수업을 만들고 싶은 선생님입니다. 시각적 설계와 전달력으로 학습 몰입을 끌어올리는 데 탁월합니다."
+      },
+      "chapters": [
+        {
+          "page": 124,
+          "title": "캔바로 포트폴리오 웹사이트 만들기",
+          "description": "학생 작품을 웹사이트로 공유해요."
+        },
+        {
+          "page": 129,
+          "title": "Canva AI로 시뮬레이션 수업자료 만들기",
+          "description": "수업에 꼭 맞는 시뮬레이션 자료를 쉽고 빠르게 만들어 보세요."
+        }
+      ]
+    },
+    {
+      "id": "minecraft-education",
+      "name": "마인크래프트 에듀케이션",
+      "officialName": "Minecraft Education",
+      "homepage": "https://education.minecraft.net/",
+      "tagline": "프로젝트와 협업을 게임 세계로 확장하는 몰입형 학습 도구",
+      "summary": "창의적 구축과 문제 해결을 중심으로 학생들이 직접 세계를 만들며 배우게 하는 프로젝트형 도구입니다.",
+      "mbtiProfile": {
+        "title": "프로젝트 빌더형",
+        "summary": "학생이 직접 만들고 협업하며 배우는 긴 호흡의 프로젝트를 좋아하는 선생님입니다. 교실을 하나의 제작 스튜디오처럼 운영할 때 빛납니다."
+      },
+      "chapters": [
+        {
+          "page": 135,
+          "title": "Minecraft Education으로 창의적 세계 구축하기",
+          "description": "학생들이 사랑하는 게임, 최고의 학습 도구로 활용하기"
+        }
+      ]
+    },
+    {
+      "id": "notion",
+      "name": "노션",
+      "officialName": "Notion",
+      "homepage": "https://www.notion.com/",
+      "tagline": "자료 공유와 학급 관리를 하나의 공간으로 정리하는 도구",
+      "summary": "문서, 데이터베이스, 링크 보드를 한곳에 정리해 수업과 학급 운영을 체계화하기 좋습니다.",
+      "mbtiProfile": {
+        "title": "체계 큐레이터형",
+        "summary": "복잡한 자료와 흐름을 한 화면에 정리하는 데서 안정감을 느끼는 선생님입니다. 수업 자료, 기록, 관리 체계를 촘촘하게 연결하는 데 강합니다."
+      },
+      "chapters": [
+        {
+          "page": 172,
+          "title": "노션으로 쉽고 빠르게 멀티미디어 자료 공유하기",
+          "description": "이제 복잡한 자료는 노션 하나로 정리해 보세요."
+        },
+        {
+          "page": 251,
+          "title": "노션 데이터베이스로 학급 관리하기",
+          "description": "엑셀로 헤매지 말고, 노션 하나로 학생 기록을 정리해 보세요."
+        }
+      ]
+    },
+    {
+      "id": "padlet",
+      "name": "패들렛",
+      "officialName": "Padlet",
+      "homepage": "https://padlet.com/",
+      "tagline": "한 페이지에 학급 소통과 자료 공유를 모아 두는 협업 보드",
+      "summary": "게시판처럼 직관적인 화면으로 학급 운영과 아이디어 공유를 가볍게 시작하기 좋습니다.",
+      "chapters": [
+        {
+          "page": 244,
+          "title": "패들렛으로 학급 경영하기",
+          "description": "한 페이지에 우리반을 담아 보세요."
+        }
+      ]
+    },
+    {
+      "id": "classdojo",
+      "name": "클래스도조",
+      "officialName": "ClassDojo",
+      "homepage": "https://www.classdojo.com/",
+      "tagline": "포인트와 캐릭터로 학급 참여와 관계를 키우는 도구",
+      "summary": "학생 참여, 습관 형성, 학부모 소통까지 학급 운영 전반에 활용할 수 있는 관계 중심 플랫폼입니다.",
+      "mbtiProfile": {
+        "title": "관계 성장형",
+        "summary": "학습 성과만큼 학급 분위기와 학생의 감정 신호를 중요하게 여기는 선생님입니다. 작은 동기부여와 따뜻한 관계 설계에 특히 강합니다."
+      },
+      "chapters": [
+        {
+          "page": 269,
+          "title": "ClassDojo, 귀여운 몬스터로 신나는 학급 관리하기",
+          "description": "포인트 적립과 귀여운 몬스터 꾸미기로 학생들이 스스로 참여하는 학급을 만들어 보세요."
+        }
+      ]
+    },
+    {
+      "id": "microsoft-reflect",
+      "name": "마이크로소프트 리플렉트",
+      "officialName": "Microsoft Reflect",
+      "homepage": "https://reflect.microsoft.com/",
+      "tagline": "학생 감정과 마음 신호를 데이터로 확인하는 정서 체크 도구",
+      "summary": "정기적인 감정 체크와 관계 회복을 데이터로 살펴볼 수 있어 학급 운영에 유용합니다.",
+      "chapters": [
+        {
+          "page": 299,
+          "title": "Microsoft Reflect로 감정 모니터링하기",
+          "description": "놓치기 쉬운 감정 신호를 데이터로 파악하여 모든 학생을 챙기는 스마트 교실을 만들어 보세요."
+        }
+      ]
+    }
+  ],
+  "worldcup": {
+    "intro": "책에 실린 대표 에듀테크 16개를 1:1 매치로 겨루게 하고, 마지막에 참가자 전체의 우승 선택 비율을 보여줍니다.",
+    "toolIds": [
+      "google-forms",
+      "blooket",
+      "zep-quiz",
+      "plickers",
+      "zoomit",
+      "onenote",
+      "phet",
+      "flourish",
+      "google-earth",
+      "bookcreator",
+      "canva",
+      "minecraft-education",
+      "notion",
+      "padlet",
+      "classdojo",
+      "microsoft-reflect"
+    ]
+  },
+  "mbti": {
+    "intro": "질문에 답할수록 선생님의 수업 스타일에 잘 맞는 에듀테크 한 가지가 도출되고, 라이브 참가자들의 결과 분포도 함께 보여줍니다.",
+    "resultToolIds": [
+      "blooket",
+      "plickers",
+      "canva",
+      "notion",
+      "bookcreator",
+      "minecraft-education",
+      "phet",
+      "classdojo"
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "새 학기 첫 시간, 가장 먼저 만들고 싶은 장면은?",
+        "options": [
+          {
+            "label": "교실이 한 번에 달아오르는 게임 한 판",
+            "weights": {
+              "blooket": 3,
+              "classdojo": 1
+            }
+          },
+          {
+            "label": "모두의 생각을 빠르게 확인하는 즉답 체크",
+            "weights": {
+              "plickers": 3,
+              "notion": 1
+            }
+          },
+          {
+            "label": "보는 순간 주제가 살아나는 시각 자료",
+            "weights": {
+              "canva": 3,
+              "bookcreator": 1
+            }
+          },
+          {
+            "label": "학생이 직접 만들며 탐구하는 프로젝트 출발",
+            "weights": {
+              "minecraft-education": 2,
+              "phet": 2
+            }
+          }
+        ]
+      },
+      {
+        "id": "q2",
+        "prompt": "자료를 준비할 때 더 끌리는 방식은?",
+        "options": [
+          {
+            "label": "짧고 강한 참여 활동부터 준비한다",
+            "weights": {
+              "blooket": 2,
+              "plickers": 2
+            }
+          },
+          {
+            "label": "한눈에 들어오는 시각 구성을 먼저 잡는다",
+            "weights": {
+              "canva": 3,
+              "bookcreator": 1
+            }
+          },
+          {
+            "label": "페이지와 데이터 흐름을 질서 있게 엮는다",
+            "weights": {
+              "notion": 3,
+              "bookcreator": 1
+            }
+          },
+          {
+            "label": "학생이 조작하며 개념을 발견할 장면을 설계한다",
+            "weights": {
+              "phet": 3,
+              "minecraft-education": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "q3",
+        "prompt": "학생 참여를 볼 때 가장 중요하게 보는 것은?",
+        "options": [
+          {
+            "label": "와, 재밌다 하고 바로 반응하는 표정",
+            "weights": {
+              "blooket": 3,
+              "classdojo": 1
+            }
+          },
+          {
+            "label": "모두가 답에 참여했는지 보이는 응답률",
+            "weights": {
+              "plickers": 3,
+              "notion": 1
+            }
+          },
+          {
+            "label": "완성된 결과물의 표현력과 전달력",
+            "weights": {
+              "canva": 2,
+              "bookcreator": 2
+            }
+          },
+          {
+            "label": "실험과 시행착오를 거치며 이해가 깊어지는 과정",
+            "weights": {
+              "phet": 3,
+              "minecraft-education": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "q4",
+        "prompt": "추가 준비 시간 15분이 생기면 무엇을 하시겠어요?",
+        "options": [
+          {
+            "label": "바로 돌릴 수 있는 퀴즈를 한 세트 더 만든다",
+            "weights": {
+              "blooket": 3,
+              "plickers": 1
+            }
+          },
+          {
+            "label": "수업 보드와 자료 링크 구조를 정리한다",
+            "weights": {
+              "notion": 3,
+              "classdojo": 1
+            }
+          },
+          {
+            "label": "포스터와 슬라이드의 완성도를 끌어올린다",
+            "weights": {
+              "canva": 3,
+              "bookcreator": 1
+            }
+          },
+          {
+            "label": "학생이 손대볼 수 있는 월드나 시뮬레이션을 세팅한다",
+            "weights": {
+              "minecraft-education": 2,
+              "phet": 2
+            }
+          }
+        ]
+      },
+      {
+        "id": "q5",
+        "prompt": "학생들이 수업 후 남겼으면 하는 것은?",
+        "options": [
+          {
+            "label": "다음 시간도 기다려지는 에너지",
+            "weights": {
+              "blooket": 3,
+              "classdojo": 1
+            }
+          },
+          {
+            "label": "내 생각이 한눈에 정리된 반응 데이터",
+            "weights": {
+              "plickers": 3,
+              "notion": 1
+            }
+          },
+          {
+            "label": "공유할 만한 보기 좋은 산출물",
+            "weights": {
+              "canva": 2,
+              "bookcreator": 2
+            }
+          },
+          {
+            "label": "개념을 몸으로 이해한 탐구의 흔적",
+            "weights": {
+              "phet": 2,
+              "minecraft-education": 2
+            }
+          }
+        ]
+      },
+      {
+        "id": "q6",
+        "prompt": "한 학기 운영 철학에 더 가까운 문장은?",
+        "options": [
+          {
+            "label": "자주 반응을 확인하며 템포 있게 끌고 간다",
+            "weights": {
+              "plickers": 3,
+              "blooket": 1
+            }
+          },
+          {
+            "label": "자료와 기록을 차곡차곡 쌓아 흐름을 만든다",
+            "weights": {
+              "notion": 2,
+              "bookcreator": 2
+            }
+          },
+          {
+            "label": "보이는 순간 몰입이 생기는 수업이 좋다",
+            "weights": {
+              "canva": 3,
+              "minecraft-education": 1
+            }
+          },
+          {
+            "label": "친구와 함께 만들며 배우는 장면이 핵심이다",
+            "weights": {
+              "minecraft-education": 2,
+              "classdojo": 2
+            }
+          }
+        ]
+      },
+      {
+        "id": "q7",
+        "prompt": "가장 마음이 가는 학생 산출물은?",
+        "options": [
+          {
+            "label": "즉시 공유할 수 있는 한 장의 시각 자료",
+            "weights": {
+              "canva": 3,
+              "blooket": 1
+            }
+          },
+          {
+            "label": "반 전체의 성장을 담은 공동 기록물",
+            "weights": {
+              "bookcreator": 3,
+              "notion": 1
+            }
+          },
+          {
+            "label": "직접 만든 미션, 건축, 월드 결과물",
+            "weights": {
+              "minecraft-education": 3,
+              "classdojo": 1
+            }
+          },
+          {
+            "label": "실험 결과와 관찰로 이어지는 탐구 보고",
+            "weights": {
+              "phet": 3,
+              "plickers": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "q8",
+        "prompt": "학급 운영에서 가장 놓치고 싶지 않은 것은?",
+        "options": [
+          {
+            "label": "개별 학생의 감정과 동기 변화",
+            "weights": {
+              "classdojo": 3,
+              "bookcreator": 1
+            }
+          },
+          {
+            "label": "교실 전체의 즉각적인 신호와 참여도",
+            "weights": {
+              "plickers": 2,
+              "blooket": 2
+            }
+          },
+          {
+            "label": "자료, 링크, 기록이 흔들리지 않는 구조",
+            "weights": {
+              "notion": 3,
+              "canva": 1
+            }
+          },
+          {
+            "label": "오래 기억되는 체험 중심 수업의 인상",
+            "weights": {
+              "minecraft-education": 2,
+              "phet": 2
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-sm: calc(var(--radius) - 6px);
+  --radius-md: calc(var(--radius) - 3px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 6px);
+}
+
+:root {
+  --radius: 1.55rem;
+  --background: #fcfbff;
+  --foreground: #1d2249;
+  --card: rgba(255, 255, 255, 0.86);
+  --card-foreground: #1d2249;
+  --popover: #ffffff;
+  --popover-foreground: #1d2249;
+  --primary: #3650eb;
+  --primary-foreground: #ffffff;
+  --secondary: #eef1ff;
+  --secondary-foreground: #25308f;
+  --muted: #f4f5ff;
+  --muted-foreground: #6670a5;
+  --accent: #fff4ea;
+  --accent-foreground: #8e4b22;
+  --border: rgba(78, 94, 176, 0.12);
+  --input: rgba(78, 94, 176, 0.14);
+  --ring: rgba(63, 85, 251, 0.24);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: "IBM Plex Sans KR", sans-serif;
+    background-image:
+      radial-gradient(circle at 0% 0%, rgba(63, 85, 251, 0.18), transparent 28%),
+      radial-gradient(circle at 100% 12%, rgba(255, 143, 79, 0.18), transparent 24%),
+      linear-gradient(180deg, #ded8ff 0%, #f6f3ff 44%, #fffcf8 100%);
+    min-height: 100vh;
+  }
+
+  body::before {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    content: "";
+    background-image:
+      linear-gradient(rgba(55, 61, 141, 0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(55, 61, 141, 0.05) 1px, transparent 1px);
+    background-size: 24px 24px;
+    mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.7), transparent 88%);
+  }
+
+  button {
+    @apply cursor-pointer;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: "Black Han Sans", sans-serif;
+    letter-spacing: -0.02em;
+  }
+
+  .surface-glass {
+    background:
+      linear-gradient(180deg, rgba(255, 255, 255, 0.82), rgba(250, 248, 255, 0.88)),
+      var(--card);
+    backdrop-filter: blur(22px);
+  }
+
+  .shadow-brand {
+    box-shadow:
+      0 28px 90px rgba(39, 44, 101, 0.14),
+      0 4px 16px rgba(255, 143, 79, 0.06);
+  }
+
+  .story-grid {
+    background-image:
+      linear-gradient(rgba(55, 61, 141, 0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(55, 61, 141, 0.06) 1px, transparent 1px);
+    background-size: 28px 28px;
+  }
+
+  .soft-ring {
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.6);
+  }
+}

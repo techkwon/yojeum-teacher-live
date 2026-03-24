@@ -1,0 +1,18 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /liveVotes/{program}/votes/{participantId} {
+      allow read: if true;
+      allow create, update: if
+        program in ['worldcup', 'mbti'] &&
+        request.resource.data.keys().hasOnly(['participantId', 'program', 'resultId', 'updatedAt']) &&
+        request.resource.data.participantId == participantId &&
+        request.resource.data.program == program &&
+        request.resource.data.resultId is string &&
+        request.resource.data.resultId.size() > 0 &&
+        request.resource.data.resultId.size() < 100;
+      allow delete: if false;
+    }
+  }
+}
